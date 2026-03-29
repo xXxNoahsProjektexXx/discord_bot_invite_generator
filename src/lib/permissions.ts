@@ -1,0 +1,17 @@
+export const PERMISSIONS = [
+    { name: "Administrator", value: 8 },
+    { name: "Manage Guild", value: 32 },
+    { name: "Manage Roles", value: 268435456 },
+    { name: "Kick Members", value: 2 },
+    { name: "Ban Members", value: 4 },
+    { name: "Send Messages", value: 2048 },
+    { name: "Manage Messages", value: 8192 },
+    { name: "Embed Links", value: 16384 },
+    { name: "Attach Files", value: 32768 },
+    { name: "Read Message History", value: 65536 },
+    { name: "Use Slash Commands", value: 2147483648 },
+    { name: "View Channels", value: 1024 },
+    { name: "Manage Events", value: 8589934592 },
+    { name: "Create Public Threads", value: 34359738368 },
+    { name: "Send Messages in Threads", value: 274877906944 },
+];
